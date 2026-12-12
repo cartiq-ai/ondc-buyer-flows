@@ -1,0 +1,205 @@
+{
+  "context": {
+    "bpp_id": "seller-app.example.com",
+    "bpp_uri": "https://seller-app.example.com/ondc",
+    "domain": "ONDC:RET10",
+    "core_version": "1.2.0",
+    "bap_id": "buyer-app.example.com",
+    "bap_uri": "https://buyer-app.example.com/protocol/v1",
+    "transaction_id": "b4ab4f70-8890-4d41-93ef-c7b75581f086",
+    "message_id": "5e84f381-6f3b-4549-81c6-cf0d538255cb",
+    "country": "IND",
+    "city": "std:080",
+    "timestamp": "2025-01-31T10:22:44.002Z",
+    "action": "on_status"
+  },
+  "message": {
+    "order": {
+      "id": "2025-01-31-267511",
+      "state": "In-progress",
+      "provider": {
+        "id": "CU210",
+        "locations": [
+          {
+            "id": "L1"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "600006",
+          "quantity": {
+            "count": 1
+          },
+          "fulfillment_id": "L-F-1738318481943"
+        }
+      ],
+      "billing": {
+        "name": "Test User",
+        "address": {
+          "name": "Test User",
+          "building": "Test Building",
+          "locality": "Test Locality",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "country": "IND",
+          "area_code": "560038"
+        },
+        "email": "buyer@example.com",
+        "phone": "9999999999",
+        "created_at": "2025-01-31T10:16:24.435Z",
+        "updated_at": "2025-01-31T10:16:24.435Z"
+      },
+      "fulfillments": [
+        {
+          "id": "L-F-1738318481943",
+          "type": "Delivery",
+          "@ondc/org/TAT": "P7DT72H",
+          "@ondc/org/provider_name": "Test",
+          "state": {
+            "descriptor": {
+              "code": "Out-for-delivery",
+              "images": []
+            }
+          },
+          "tracking": true,
+          "start": {
+            "location": {
+              "id": "L1",
+              "descriptor": {
+                "name": "Test",
+                "images": []
+              },
+              "gps": "12.9716,77.5946",
+              "address": {
+                "locality": "Test Locality",
+                "city": "Bengaluru",
+                "state": "Karnataka",
+                "area_code": "560038"
+              }
+            },
+            "time": {
+              "range": {
+                "start": "2025-01-31T10:18:52.761Z",
+                "end": "2025-02-02T10:18:52.761Z"
+              },
+              "timestamp": "2025-01-31T10:21:44.472Z"
+            },
+            "contact": {
+              "phone": "9999999999",
+              "email": "buyer@example.com"
+            }
+          },
+          "end": {
+            "location": {
+              "gps": "12.9716,77.5946",
+              "address": {
+                "name": "Test User",
+                "building": "Test Building",
+                "locality": "Test Locality",
+                "city": "Bengaluru",
+                "state": "Karnataka",
+                "country": "IND",
+                "area_code": "560038"
+              }
+            },
+            "time": {
+              "range": {
+                "start": "2025-02-02T10:18:52.761Z",
+                "end": "2025-02-09T10:18:52.761Z"
+              }
+            },
+            "contact": {
+              "phone": "9999999999"
+            },
+            "person": {
+              "name": "Test User"
+            }
+          },
+          "tags": [
+            {
+              "code": "routing",
+              "list": [
+                {
+                  "code": "type",
+                  "value": "P2H2P"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "quote": {
+        "price": {
+          "currency": "INR",
+          "value": "160.00"
+        },
+        "breakup": [
+          {
+            "@ondc/org/item_id": "600006",
+            "@ondc/org/item_quantity": {
+              "count": 1
+            },
+            "@ondc/org/title_type": "item",
+            "item": {
+              "price": {
+                "currency": "INR",
+                "value": "60.00"
+              }
+            },
+            "title": "3 Mfloor Mop Cotton",
+            "price": {
+              "currency": "INR",
+              "value": "60.00"
+            }
+          },
+          {
+            "@ondc/org/item_id": "L-F-1738318481943",
+            "@ondc/org/title_type": "delivery",
+            "title": "Delivery Charges",
+            "price": {
+              "currency": "INR",
+              "value": "100.00"
+            }
+          }
+        ],
+        "ttl": "P1D"
+      },
+      "payment": {
+        "uri": "https://razorpay.com/",
+        "tl_method": "http/get",
+        "params": {
+          "transaction_id": "order_Pq0wnBOZTSJrMM",
+          "amount": "160.00",
+          "currency": "INR"
+        },
+        "type": "ON-ORDER",
+        "status": "PAID",
+        "collected_by": "BAP",
+        "@ondc/org/buyer_app_finder_fee_type": "percent",
+        "@ondc/org/buyer_app_finder_fee_amount": "3.0",
+        "@ondc/org/settlement_basis": "delivery",
+        "@ondc/org/settlement_details": [
+          {
+            "settlement_counterparty": "seller-app",
+            "settlement_phase": "sale-amount",
+            "settlement_type": "neft",
+            "settlement_bank_account_no": "000000000000",
+            "settlement_ifsc_code": "TEST0000000",
+            "bank_name": "Test Bank",
+            "branch_name": "Test Branch",
+            "beneficiary_name": "Test Seller Pvt Ltd"
+          }
+        ]
+      },
+      "created_at": "2025-01-31T10:17:52.178Z",
+      "updated_at": "2025-01-31T10:22:43.997Z",
+      "documents": [
+        {
+          "url": "https://seller-app.example.com/images/invoice/2025-01-31-267511.pdf",
+          "label": "Invoice"
+        }
+      ]
+    }
+  }
+}

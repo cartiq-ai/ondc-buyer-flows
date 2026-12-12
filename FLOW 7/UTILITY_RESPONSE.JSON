@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "response": {
+    "message": "Logs were verified successfully",
+    "report": {},
+    "bpp_id": "seller-app.example.com",
+    "bap_id": "buyer-app.example.com",
+    "domain": "ONDC:RET10",
+    "reportTimestamp": "2025-02-01T07:51:04.123Z"
+  },
+  "signature": "<signature>",
+  "signTimestamp": "2025-02-01T07:51:04.123Z"
+}

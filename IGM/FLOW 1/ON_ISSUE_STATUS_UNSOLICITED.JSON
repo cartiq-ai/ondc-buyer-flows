@@ -1,0 +1,104 @@
+{
+  "message": {
+    "issue": {
+      "id": "562ef7e9-3b8c-4ef3-88c2-3b15159a668a",
+      "issue_actions": {
+        "respondent_actions": [
+          {
+            "respondent_action": "PROCESSING",
+            "updated_by": {
+              "org": {
+                "name": "seller-app.example.com::ONDC:RET10"
+              },
+              "contact": {
+                "phone": "9999999999",
+                "email": "buyer@example.com"
+              },
+              "person": {
+                "name": "Test User"
+              }
+            },
+            "short_desc": "Complaint is being processed",
+            "cascaded_level": 1,
+            "updated_at": "2025-01-30T18:32:34.903Z"
+          },
+          {
+            "respondent_action": "RESOLVED",
+            "short_desc": "SORRY",
+            "updated_by": {
+              "org": {
+                "name": "seller-app.example.com::ONDC:RET10"
+              },
+              "contact": {
+                "phone": "9999999999",
+                "email": "buyer@example.com"
+              },
+              "person": {
+                "name": "Test User"
+              }
+            },
+            "cascaded_level": 1,
+            "updated_at": "2025-01-30T18:37:53.770Z"
+          }
+        ]
+      },
+      "created_at": "2025-01-30T18:32:32.083Z",
+      "updated_at": "2025-01-30T18:37:53.770Z",
+      "resolution_provider": {
+        "respondent_info": {
+          "type": "TRANSACTION-COUNTERPARTY-NP",
+          "organization": {
+            "org": {
+              "name": "seller-app.example.com::ONDC:RET10"
+            },
+            "contact": {
+              "phone": "9999999999",
+              "email": "buyer@example.com"
+            },
+            "person": {
+              "name": "Test User"
+            }
+          },
+          "resolution_support": {
+            "contact": {
+              "phone": "9999999999",
+              "email": "buyer@example.com"
+            },
+            "gros": [
+              {
+                "contact": {
+                  "phone": "9999999999",
+                  "email": "buyer@example.com"
+                },
+                "person": {
+                  "name": "Test User"
+                },
+                "gro_type": "TRANSACTION-COUNTERPARTY-NP-GRO"
+              }
+            ]
+          }
+        }
+      },
+      "resolution": {
+        "action_triggered": "NO-ACTION",
+        "resolution_action": "RESOLVE",
+        "short_desc": "SORRY",
+        "long_desc": "SORRY"
+      }
+    }
+  },
+  "context": {
+    "bpp_id": "seller-app.example.com",
+    "bpp_uri": "https://seller-app.example.com/ondc",
+    "domain": "ONDC:RET10",
+    "core_version": "1.0.0",
+    "bap_id": "buyer-app.example.com",
+    "bap_uri": "https://buyer-app.example.com/protocol/v1",
+    "transaction_id": "d54b72a8-8395-4770-90d5-d8a9ebbc32e6",
+    "message_id": "44bac1a3-a3f9-47e2-ba1c-f32f5ef19cbd",
+    "country": "IND",
+    "city": "std:080",
+    "timestamp": "2025-01-30T18:37:53.770Z",
+    "action": "on_issue_status"
+  }
+}

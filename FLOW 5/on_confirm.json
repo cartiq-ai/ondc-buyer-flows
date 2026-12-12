@@ -1,0 +1,213 @@
+{
+  "context": {
+    "bpp_id": "seller-app.example.com",
+    "bpp_uri": "https://seller-app.example.com/ondc",
+    "domain": "ONDC:RET10",
+    "core_version": "1.2.0",
+    "bap_id": "buyer-app.example.com",
+    "bap_uri": "https://buyer-app.example.com/protocol/v1",
+    "transaction_id": "7b4ba367-48fa-4880-91b8-7e459c15c385",
+    "message_id": "8a4b4276-2dac-476f-8385-aef2a20e3c25",
+    "country": "IND",
+    "city": "std:080",
+    "timestamp": "2025-02-01T04:05:20.170Z",
+    "action": "on_confirm"
+  },
+  "message": {
+    "order": {
+      "provider": {
+        "id": "CU210",
+        "locations": [
+          {
+            "id": "L1"
+          }
+        ]
+      },
+      "fulfillments": [
+        {
+          "id": "L-F-1738382548799",
+          "type": "Delivery",
+          "@ondc/org/TAT": "P7DT1H",
+          "@ondc/org/provider_name": "Test",
+          "state": {
+            "descriptor": {
+              "code": "Pending"
+            }
+          },
+          "tracking": true,
+          "end": {
+            "location": {
+              "gps": "12.9716,77.5946",
+              "address": {
+                "name": "Test User",
+                "building": "Test Building",
+                "locality": "Test Locality",
+                "city": "Bengaluru",
+                "state": "Karnataka",
+                "country": "IND",
+                "area_code": "560038"
+              }
+            },
+            "contact": {
+              "phone": "9999999999"
+            },
+            "person": {
+              "name": "Test User"
+            },
+            "time": {
+              "range": {
+                "start": "2025-02-03T04:06:20.282Z",
+                "end": "2025-02-10T04:06:20.282Z"
+              }
+            }
+          },
+          "start": {
+            "location": {
+              "id": "L1",
+              "descriptor": {
+                "name": "Test"
+              },
+              "gps": "12.9716,77.5946",
+              "address": {
+                "locality": "Test Locality",
+                "city": "Bengaluru",
+                "state": "Karnataka",
+                "area_code": "560038"
+              }
+            },
+            "contact": {
+              "phone": "9999999999",
+              "email": "buyer@example.com"
+            },
+            "time": {
+              "range": {
+                "start": "2025-02-01T04:06:20.282Z",
+                "end": "2025-02-03T04:06:20.282Z"
+              }
+            }
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "I1738259649082",
+          "quantity": {
+            "count": 1
+          },
+          "fulfillment_id": "L-F-1738382548799"
+        }
+      ],
+      "quote": {
+        "price": {
+          "currency": "INR",
+          "value": "185.00"
+        },
+        "breakup": [
+          {
+            "@ondc/org/item_id": "I1738259649082",
+            "@ondc/org/item_quantity": {
+              "count": 1
+            },
+            "@ondc/org/title_type": "item",
+            "item": {
+              "price": {
+                "currency": "INR",
+                "value": "85.00"
+              }
+            },
+            "title": "BISLERI 20 LTR",
+            "price": {
+              "currency": "INR",
+              "value": "85.00"
+            }
+          },
+          {
+            "@ondc/org/item_id": "L-F-1738382548799",
+            "@ondc/org/title_type": "delivery",
+            "title": "Delivery Charges",
+            "price": {
+              "currency": "INR",
+              "value": "100.00"
+            }
+          }
+        ],
+        "ttl": "P1D"
+      },
+      "state": "Created",
+      "tags": [
+        {
+          "code": "bpp_terms",
+          "list": [
+            {
+              "code": "np_type",
+              "value": "MSN"
+            },
+            {
+              "code": "tax_number",
+              "value": "00AAAAA0000A1Z0"
+            },
+            {
+              "code": "provider_tax_number",
+              "value": "AAAAA0000A"
+            }
+          ]
+        },
+        {
+          "code": "bap_terms",
+          "list": [
+            {
+              "code": "tax_number",
+              "value": "00AAAAA0000A1Z0"
+            }
+          ]
+        }
+      ],
+      "billing": {
+        "name": "Test User",
+        "address": {
+          "name": "Test User",
+          "building": "Test Building",
+          "locality": "Test Locality",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "country": "IND",
+          "area_code": "560038"
+        },
+        "email": "buyer@example.com",
+        "phone": "9999999999",
+        "created_at": "2025-02-01T04:03:29.019Z",
+        "updated_at": "2025-02-01T04:03:29.019Z"
+      },
+      "payment": {
+        "uri": "https://razorpay.com/",
+        "tl_method": "http/get",
+        "params": {
+          "amount": "185.00",
+          "currency": "INR",
+          "transaction_id": "order_PqJ7xpN9PVrys2"
+        },
+        "status": "PAID",
+        "type": "ON-ORDER",
+        "collected_by": "BAP",
+        "@ondc/org/buyer_app_finder_fee_type": "percent",
+        "@ondc/org/buyer_app_finder_fee_amount": "3.0",
+        "@ondc/org/settlement_basis": "delivery",
+        "@ondc/org/settlement_details": [
+          {
+            "settlement_counterparty": "seller-app",
+            "settlement_type": "neft",
+            "settlement_bank_account_no": "000000000000",
+            "settlement_ifsc_code": "TEST0000000",
+            "bank_name": "Test Bank",
+            "branch_name": "Test Branch",
+            "beneficiary_name": "Test Seller Pvt Ltd",
+            "settlement_phase": "sale-amount"
+          }
+        ]
+      },
+      "id": "2025-02-01-363113",
+      "created_at": "2025-02-01T04:05:19.657Z",
+      "updated_at": "2025-02-01T04:05:20.170Z"
+    }
+  }
+}

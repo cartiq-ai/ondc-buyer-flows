@@ -1,0 +1,77 @@
+{
+  "context": {
+    "domain": "ONDC:RET10",
+    "country": "IND",
+    "city": "std:080",
+    "action": "init",
+    "core_version": "1.2.0",
+    "bap_id": "buyer-app.example.com",
+    "bap_uri": "https://buyer-app.example.com/protocol/v1",
+    "bpp_uri": "https://seller-app.example.com/ondc",
+    "transaction_id": "1fe0ea63-cf2b-4e45-8e23-9ffd675efe55",
+    "message_id": "b8165b1b-e01f-40d5-9948-38c7ccd3359b",
+    "timestamp": "2025-02-01T04:24:48.375Z",
+    "bpp_id": "seller-app.example.com",
+    "ttl": "PT30S"
+  },
+  "message": {
+    "order": {
+      "provider": {
+        "id": "CU210",
+        "locations": [
+          {
+            "id": "L1"
+          }
+        ]
+      },
+      "items": [
+        {
+          "id": "I1738259649082",
+          "quantity": {
+            "count": 2
+          },
+          "fulfillment_id": "L-F-1738383819944"
+        }
+      ],
+      "billing": {
+        "address": {
+          "building": "Test Building",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "country": "IND",
+          "area_code": "560038",
+          "locality": "Test Locality",
+          "name": "Test User"
+        },
+        "phone": "9999999999",
+        "name": "Test User",
+        "email": "buyer@example.com",
+        "created_at": "2025-02-01T04:24:48.375Z",
+        "updated_at": "2025-02-01T04:24:48.375Z"
+      },
+      "fulfillments": [
+        {
+          "id": "L-F-1738383819944",
+          "type": "Delivery",
+          "end": {
+            "contact": {
+              "phone": "9999999999"
+            },
+            "location": {
+              "gps": "12.9716,77.5946",
+              "address": {
+                "building": "Test Building",
+                "city": "Bengaluru",
+                "state": "Karnataka",
+                "country": "IND",
+                "area_code": "560038",
+                "locality": "Test Locality",
+                "name": "Test User"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
